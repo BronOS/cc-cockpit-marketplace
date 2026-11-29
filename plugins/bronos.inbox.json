@@ -4,9 +4,9 @@
   "description": "One list of what needs you across Chat, Mail and Jira (any plugin that offers an inbox feed, version 2), placed in groups by your own rules (Jev questions included), with done, snooze, undo and search, and Calendar's agenda in a slot. It reads the other plugins through their services and has no account of its own. Needs cc-cockpit 0.10.0.",
   "author": "BronOS",
   "repo": "https://github.com/BronOS/cc-cockpit-inbox.git",
-  "version": "0.4.0",
-  "tag": "v0.4.0",
-  "commit": "f63cc165a0545600817f510be0dbc11deb569580",
+  "version": "0.4.1",
+  "tag": "v0.4.1",
+  "commit": "3c25f2c74f4c84474b819c2699dbedcca8701dda",
   "api": 1,
   "category": "productivity",
   "owners": [
