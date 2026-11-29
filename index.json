@@ -92,6 +92,21 @@
       }
     },
     {
+      "id": "bronos.fm",
+      "name": "FM",
+      "description": "Apple's on-device model (macOS 27 Foundation Models) writes the one line Inbox shows for each item, from its full content when the source shares it. Local and free; nothing leaves the Mac. Needs macOS 27 with Apple Intelligence and the fm license (sudo fm license).",
+      "author": "BronOS",
+      "repo": "https://github.com/BronOS/cc-cockpit-fm.git",
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "commit": "eee19c63101af86f0134d632cdc30c8765e24c52",
+      "api": 1,
+      "category": "ai",
+      "preview": {
+        "sha256": "b3a6dca736690b147c598064858efc5fb64e67884516bf57cbfd08dec2a2359d"
+      }
+    },
+    {
       "id": "bronos.gitea",
       "name": "Gitea / Forgejo",
       "description": "Your work on a Gitea or Forgejo server next to your Claude sessions: review requests (yours and your team's), your open pull requests with what happened last, issues assigned to you or mentioning you (and, if you like, the ones you opened), and your failed CI runs, with unread marks. An item opens in an overlay with the conversation, the checks, the changed files and, where the server has the API, the end of each failed job's log; Discuss with Claude hands it to a session. Signs in with a server address and an access token (bound to that server). Asks the server what it supports (Gitea 1.23 and newer, Forgejo). Writes only on your click: re-run failed jobs where the server can, mark the notification read. Provides an inbox-feed for Inbox, with the same labels as the GitHub plugin. Needs cc-cockpit 0.16.2.",
