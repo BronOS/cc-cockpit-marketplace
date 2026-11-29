@@ -56,7 +56,10 @@
       "tag": "v0.5.0",
       "commit": "d5d08c8469e3c12f46790da628d2809ee381fa01",
       "api": 1,
-      "category": "integrations"
+      "category": "integrations",
+      "preview": {
+        "sha256": "2aea08c54b9529888ee3a26fbf2b1b065ce9d5673e3a87b8ced22979580da5f9"
+      }
     },
     {
       "id": "bronos.deberc",
