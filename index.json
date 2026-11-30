@@ -272,6 +272,18 @@
       }
     },
     {
+      "id": "bronos.speak",
+      "name": "Speak",
+      "description": "Reads Claude's replies aloud in the tabs where you switch it on (right-click a Claude tab › Read replies aloud), and announces new Inbox items, upcoming meetings and the tasks Autopilot picks up, with free voices that run on this computer: Kokoro (Apache 2.0) for English, Spanish, French, Italian, Portuguese (Brazil) and Hindi, and Silero for Russian (personal, non-commercial use). Optionally Claude translates first, into the language you pick, with the model you pick. Installs its own private Python and models from its settings page; nothing goes into your system. macOS (Apple silicon) and Linux (x64) desktops. Needs cc-cockpit 0.29.0.",
+      "author": "BronOS",
+      "repo": "https://github.com/BronOS/cc-cockpit-speak.git",
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "commit": "f913f94a2bd2d51b63c2b445011f7bcc6203b598",
+      "api": 1,
+      "category": "productivity"
+    },
+    {
       "id": "bronos.team",
       "name": "Team",
       "description": "Run a team of Claude tabs. Start a team, then hire members from a kickoff file (with model, effort and folder): each opens as a Claude tab in a split pane beside you, stacked in a column. Members talk through cc-cockpit Rooms (messages and shared docs) and ask you questions with ccc team ask; the Team panel shows what waits on you (answer in place), every member's state, cost, context and time, the room's activity and docs, and the team's numbers. End exports the docs, log and metrics to a folder and closes the tabs the hire opened (never yours or one you typed in). A tool, not a flow: no roles, phases or personas; bring your own kickoff files and skills. Runs only Claude tabs in this project and writes only the export folder you choose. Needs cc-cockpit 0.22.0 or later (Rooms from 0.19.1).",
