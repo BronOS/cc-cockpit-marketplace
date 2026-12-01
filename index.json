@@ -97,9 +97,9 @@
       "description": "Apple's on-device model (macOS 27 Foundation Models) writes the one line Inbox shows for each item, from its full content when the source shares it. Local and free; nothing leaves the Mac. Needs macOS 27 with Apple Intelligence and the fm license (sudo fm license).",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-fm.git",
-      "version": "0.1.1",
-      "tag": "v0.1.1",
-      "commit": "652151769c8389896d1ad211575ba1f4f242393d",
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "commit": "2922464f2b5b136a32f407185cad586a2acf8980",
       "api": 1,
       "category": "ai",
       "preview": {
