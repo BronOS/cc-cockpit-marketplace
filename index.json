@@ -139,17 +139,14 @@
     {
       "id": "bronos.gmail",
       "name": "Gmail",
-      "description": "Your Gmail in lanes (Unread, Alerts, Read), Grafana alerts grouped, sorted by Jev triage, mark read / unread. A thread opens in its own window in every view: Reader or Original, remote pictures only when you ask (through an optional proxy), notes, Ask and Discuss with Claude, and the linked Jira issue beside Jira mail (with bronos.jira). It only ever changes the read state: it never archives, labels, trashes or sends. Notes, Ask and the issue beside a mail need cc-cockpit 0.28.0.",
+      "description": "Your Gmail in lanes (Unread, Alerts, Read), Grafana alerts grouped, sorted by Jev triage, mark read / unread. A thread opens in its own window in every view: one column with the mail first, Simple text or as the sender designed it (remembered per sender), remote pictures only when you ask (through an optional proxy), notes, Ask and Discuss with Claude in a drawer. With bronos.jira, a Jira mail opens as its issue in the Jira plugin, and The mail swaps back. It only ever changes the read state: it never archives, labels, trashes or sends. The new window needs cc-cockpit 0.31.0 (older apps get a simpler header).",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-gmail.git",
-      "version": "0.9.0",
-      "tag": "v0.9.0",
-      "commit": "e6ab533f7ca30aaefcce2415e5003f11d9e53055",
+      "version": "0.10.0",
+      "tag": "v0.10.0",
+      "commit": "71b8b717543abe29a2d18fca700510dc89f34343",
       "api": 1,
-      "category": "integrations",
-      "preview": {
-        "sha256": "c23483aacea3f74cb8304d3e3f0f6d388e7b8b3df97e410fb6f7a42e1ff89728"
-      }
+      "category": "integrations"
     },
     {
       "id": "bronos.inbox",
@@ -199,12 +196,12 @@
     {
       "id": "bronos.jira",
       "name": "Jira",
-      "description": "Your Jira Cloud issues in lanes (Backlog, In progress, Mentioned, On hold, Done), unread marks, sorted by Jev triage, discussed with Claude. An issue opens in its own window with notes, Ask and Reply (a comment or a status change); ccc jira update drafts one for you to post (or writes directly, or is off: a setting). Shows the issue beside a Gmail mail or a calendar event that names it. Provides the jira service (issue status, the issue window) to other plugins, such as bronos.gmail, and an inbox-feed of your issues for Inbox. Notes, Ask and the issue beside a mail need cc-cockpit 0.28.0.",
+      "description": "Your Jira Cloud issues in lanes (Backlog, In progress, Mentioned, On hold, Done), unread marks, sorted by Jev triage, discussed with Claude. An issue opens in its own window with notes, Ask and Reply (a comment or a status change); ccc jira update drafts one for you to post (or writes directly, or is off: a setting). A Jira mail opened from Gmail opens the issue itself, saying what the mail was about; shows the issue beside a calendar event that names it. Provides the jira service (issue status, the issue window) to other plugins, such as bronos.gmail, and an inbox-feed of your issues for Inbox.",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-jira.git",
-      "version": "0.10.0",
-      "tag": "v0.10.0",
-      "commit": "35ec6fa57207a54ece824bc40d78bfd558ed484c",
+      "version": "0.11.0",
+      "tag": "v0.11.0",
+      "commit": "bbdeb1fcec24dcf26e11fc96670d6f23f3a928ab",
       "api": 1,
       "category": "integrations",
       "preview": {
