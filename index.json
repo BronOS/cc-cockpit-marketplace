@@ -202,9 +202,9 @@
       "description": "Your Jira Cloud issues in lanes (Backlog, In progress, Mentioned, On hold, Done), unread marks, sorted by Jev triage, discussed with Claude. An issue opens in its own window with notes, Ask and Reply (a comment or a status change); ccc jira update drafts one for you to post (or writes directly, or is off: a setting). A Jira mail opened from Gmail opens the issue itself, saying what the mail was about; shows the issue beside a calendar event that names it. Provides the jira service (issue status, the issue window) to other plugins, such as bronos.gmail, and an inbox-feed of your issues for Inbox.",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-jira.git",
-      "version": "0.11.0",
-      "tag": "v0.11.0",
-      "commit": "bbdeb1fcec24dcf26e11fc96670d6f23f3a928ab",
+      "version": "0.11.1",
+      "tag": "v0.11.1",
+      "commit": "7be12beedea892d9ebf8972a713ec5b01f62260a",
       "api": 1,
       "category": "integrations",
       "preview": {
