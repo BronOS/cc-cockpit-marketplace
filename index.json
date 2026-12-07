@@ -52,9 +52,9 @@
       "description": "Your Google Chat in lanes (Mentions, Direct messages, Spaces, Alerts, Recent), sorted by Jev triage, a conversation opened in its own window with notes, Ask and Discuss with Claude, Mark read / Mark unread. It changes nothing in Google Chat but your read state. Notes and Ask need cc-cockpit 0.28.0.",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-chat.git",
-      "version": "0.5.1",
-      "tag": "v0.5.1",
-      "commit": "a9485b4bde605b102a56408f06d047ed85315d85",
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "commit": "5c92963f324d38789b23df286e0f00c7c8036c98",
       "api": 1,
       "category": "integrations",
       "preview": {
