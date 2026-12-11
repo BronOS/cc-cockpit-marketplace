@@ -4,9 +4,9 @@
   "description": "Run a team of Claude tabs. Start a team, then hire members from a kickoff file (with model, effort and folder): each opens as a Claude tab in one tab group with you, named after the team (or in split panes or plain tabs, as you choose). Members talk through cc-cockpit Rooms (messages and shared docs) and ask you questions with ccc team ask; the Team panel shows what waits on you (answer in place), every member's state, cost, context and time, the room's activity and docs, and the team's numbers. End exports the docs, log and metrics to a folder and closes the tabs the hire opened (never yours or one you typed in). A tool, not a flow: no roles, phases or personas; bring your own kickoff files and skills. Runs only Claude tabs in this project and writes only the export folder you choose. Needs cc-cockpit 0.22.0 or later (Rooms from 0.19.1); the default Tab group layout needs 0.32.0 (older apps open members as plain tabs).",
   "author": "BronOS",
   "repo": "https://github.com/BronOS/cc-cockpit-team.git",
-  "version": "0.3.0",
-  "tag": "v0.3.0",
-  "commit": "f28ca1102cc69248f2e435160652cf550073edb3",
+  "version": "0.4.0",
+  "tag": "v0.4.0",
+  "commit": "507ed77dd1de1d5e969b59fcf9fcd6764580bd42",
   "api": 1,
   "category": "ai",
   "owners": [
