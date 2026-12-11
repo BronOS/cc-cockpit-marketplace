@@ -4,9 +4,9 @@
   "description": "Your Gmail in lanes (Unread, Alerts, Read), Grafana alerts grouped, sorted by Jev triage, mark read / unread. A thread opens in its own window in every view: one column with the mail first, Simple text or as the sender designed it (remembered per sender), remote pictures only when you ask (through an optional proxy), notes, Ask and Discuss with Claude in a drawer. With bronos.jira, a Jira mail opens as its issue in the Jira plugin, and The mail swaps back. It only ever changes the read state: it never archives, labels, trashes or sends. The new window needs cc-cockpit 0.31.0 (older apps get a simpler header).",
   "author": "BronOS",
   "repo": "https://github.com/BronOS/cc-cockpit-gmail.git",
-  "version": "0.10.1",
-  "tag": "v0.10.1",
-  "commit": "79cd788092285122ac9d7ae074b724a4a8af0f32",
+  "version": "0.11.0",
+  "tag": "v0.11.0",
+  "commit": "a9633ecb49314d308a83d4db2ffb3c3b9833af0e",
   "api": 1,
   "category": "integrations",
   "owners": [
