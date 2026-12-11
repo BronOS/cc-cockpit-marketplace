@@ -161,7 +161,10 @@
       "tag": "v0.6.0",
       "commit": "0a1355bdd217323b266540eef29485e08da9f0a7",
       "api": 1,
-      "category": "productivity"
+      "category": "productivity",
+      "preview": {
+        "sha256": "461b076daadc79f7641ad08a0e7c4311ec93393174d3d2c1d8a56403445e86fe"
+      }
     },
     {
       "id": "bronos.jev-triage",
