@@ -157,14 +157,11 @@
       "description": "One list of what needs you across Chat, Mail and Jira (any plugin that offers an inbox feed, version 2), placed in groups by your own rules (Jev questions included), with done, snooze, undo and search, and Calendar's agenda in a slot. It reads the other plugins through their services and has no account of its own. Needs cc-cockpit 0.10.0.",
       "author": "BronOS",
       "repo": "https://github.com/BronOS/cc-cockpit-inbox.git",
-      "version": "0.5.0",
-      "tag": "v0.5.0",
-      "commit": "e67bb3e25ec052d7c34b5e9ae6302db9b7fe6096",
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "commit": "0a1355bdd217323b266540eef29485e08da9f0a7",
       "api": 1,
-      "category": "productivity",
-      "preview": {
-        "sha256": "461b076daadc79f7641ad08a0e7c4311ec93393174d3d2c1d8a56403445e86fe"
-      }
+      "category": "productivity"
     },
     {
       "id": "bronos.jev-triage",
@@ -269,6 +266,21 @@
       "category": "appearance",
       "preview": {
         "sha256": "198502ffa6ae19a6c047264e2bfd64506c56d27e57fb06f8bd2b91f8af6ebadd"
+      }
+    },
+    {
+      "id": "bronos.secretary",
+      "name": "Secretary",
+      "description": "A model reads each Inbox item and sorts it by your own instructions, written in plain words: the group, a one-line summary, why, and what to do. Inbox shows its groups; with Trial mode off it marks read or files what your instructions ask, where you allow it, within a daily limit, with Undo. Claude on your own subscription or any OpenAI-compatible server (a local model keeps your mail on this Mac). Needs Inbox 0.6.0.",
+      "author": "BronOS",
+      "repo": "https://github.com/BronOS/cc-cockpit-secretary.git",
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "commit": "48418e331b635958b8a8160e7016a35a0a737e00",
+      "api": 1,
+      "category": "ai",
+      "preview": {
+        "sha256": "51315dc1bc4df9438a774c9f59a2f5eddd5cf41863e78733f12c343cdbdf1ff8"
       }
     },
     {
